@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="loginscript.js" defer></script>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Вхід</h2>
+        <form id="loginForm" novalidate>
+            <input type="text" id="username" placeholder="Username" maxlength="50" required>
+            <input type="password" id="password" placeholder="Password" minlength="6" required>
+            <button type="submit">Login</button>
+        </form>
+        <p id="login-status"></p>
+        <p>Have account?<a href="register.html">register</a></p>
+    </div>
+</body>
+</html>
