@@ -1,0 +1,104 @@
+{
+  "info": {
+    "name": "Board Games API - Full CRUD",
+    "_postman_id": "board-games-full-crud",
+    "description": "GET, POST, PUT, DELETE",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Games",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/games/",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["games", ""]
+        }
+      }
+    },
+    {
+      "name": "Get Game by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/games/games/1/",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["games", "1", ""]
+        }
+      }
+    },
+    {
+      "name": "Create Game",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type","value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Kingdomino\",\n  \"genre\": \"Strategy\",\n  \"players\": \"2-4\",\n  \"duration\": \"15-20 min\",\n  \"price\": 450,\n  \"description\": \"Build your kingdom with domino-like tiles!\",\n  \"publisher\": \"Libelud\"\n}"
+        },
+        "url": {"raw": "http://localhost:8000/games/","protocol":"http","host":["localhost"],"port":"8000","path":["games",""]}
+      }
+    },
+    {
+      "name": "Update Game",
+      "request": {
+        "method": "PUT",
+        "header": [{"key": "Content-Type","value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Kingdomino Updated\",\n  \"genre\": \"Strategy\",\n  \"players\": \"2-4\",\n  \"duration\": \"15-20 min\",\n  \"price\": 500,\n  \"description\": \"Updated description\",\n  \"publisher\": \"Libelud\"\n}"
+        },
+        "url": {"raw": "http://localhost:8000/games/1/","protocol":"http","host":["localhost"],"port":"8000","path":["games","1",""]}
+      }
+    },
+    {
+      "name": "Delete Game",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {"raw": "http://localhost:8000/games/1/","protocol":"http","host":["localhost"],"port":"8000","path":["games","1",""]}
+      }
+    },
+    {
+      "name": "Get All Publishers",
+      "request": {"method":"GET","header":[],"url":{"raw":"http://localhost:8000/games/publishers/","protocol":"http","host":["localhost"],"port":"8000","path":["games","publishers",""]}}
+    },
+    {
+      "name": "Get Publisher by ID",
+      "request": {"method":"GET","header":[],"url":{"raw":"http://localhost:8000/games/publishers/1/","protocol":"http","host":["localhost"],"port":"8000","path":["games","publishers","1",""]}}
+    },
+    {
+      "name": "Create Publisher",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type","value": "application/json"}],
+        "body": {"mode":"raw","raw":"{\n  \"name\": \"Asmodee\",\n  \"country\": \"France\",\n  \"founded\": 1995\n}"},
+        "url": {"raw":"http://localhost:8000/games/publishers/","protocol":"http","host":["localhost"],"port":"8000","path":["games","publishers",""]}
+      }
+    },
+    {
+      "name": "Update Publisher",
+      "request": {
+        "method": "PUT",
+        "header": [{"key": "Content-Type","value": "application/json"}],
+        "body": {"mode":"raw","raw":"{\n  \"name\": \"Asmodee Updated\",\n  \"country\": \"France\",\n  \"founded\": 1995\n}"},
+        "url": {"raw":"http://localhost:8000/games/publishers/1/","protocol":"http","host":["localhost"],"port":"8000","path":["games","publishers","1",""]}
+      }
+    },
+    {
+      "name": "Delete Publisher",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {"raw":"http://localhost:8000/games/publishers/1/","protocol":"http","host":["localhost"],"port":"8000","path":["games","publishers","1",""]}
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="register.js" defer></script>
+</head>
+<body>
+    <div class="form-container">
+        <h2>register</h2>
+        <form id="registerForm" novalidate>
+            <input type="text" id="username" placeholder="Username" maxlength="50" required>
+            <input type="text" id="first_name" placeholder="First name (optional)" maxlength="50">
+            <input type="text" id="last_name" placeholder="Last name (optional)" maxlength="50">
+            <input type="email" id="email" placeholder="Email" maxlength="100" required>
+            <input type="password" id="password" placeholder="Password" minlength="6" required>
+            <input type="password" id="password2" placeholder="Repeat password" minlength="6" required>
+            <button type="submit">Register</button>
+        </form>
+        <p id="register-status"></p>
+        <p>Have account? <a href="login.html">login</a></p>
+    </div>
+</body>
+</html>
