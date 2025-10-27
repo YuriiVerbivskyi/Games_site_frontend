@@ -18,7 +18,7 @@ const handleLogout = () => {
 
         complete: function() {
             removeTokensAndUser();
-            alert("Ви успішно вийшли!");
+            alert("Success logout");
             window.location.href = 'index.html';
         }
     });
